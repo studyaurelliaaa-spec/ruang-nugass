@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ruang Nugas | Temukan Cafe Favoritmu</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="nav-container">
+
+        <a href="#beranda" class="logo" data-page="beranda">
+            <span class="logo-icon">✦</span>
+            ruang<span>nugas.</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav-menu" id="navMenu">
+            <a href="#beranda" data-page="beranda" class="active">Beranda</a>
+            <a href="#kategori" data-page="kategori">Kategori</a>
+            <a href="#daftar-cafe" data-page="daftar-cafe">Daftar Cafe</a>
+            <a href="#tentang" data-page="tentang">Tentang Kami</a>
+        </nav>
+
+        <a href="#daftar-cafe" class="nav-button" data-page="daftar-cafe">
+            Jelajahi Cafe ↗
+        </a>
+
+    </div>
+</header>
+
+
+<main id="mainContent">
+
+    <!-- =========================
+         BERANDA
+    ========================== -->
+
+    <section class="screen active" id="beranda">
+
+        <div class="home-wrapper">
+
+            <div class="hero-container">
+
+                <div class="hero-content">
+
+                    <div class="hero-text-box">
+
+                        <div class="hero-label">
+                            <span>●</span>
+                            KHUSUS KOTA PALU, SULAWESI TENGAH
+                        </div>
+
+                        <h1>
+                            Temukan tempat
+                            <span>nyaman untuk nugas.</span>
+                        </h1>
+
+                        <p>
+                            Cari cafe favoritmu untuk belajar, mengerjakan tugas,
+                            atau sekadar menikmati waktu santai.
+                            Temukan ruang yang cocok untuk aktivitasmu.
+                        </p>
+
+                        <form class="search-box" id="searchForm">
+                            <span class="search-icon">⌕</span>
+
+                            <input
+                                type="text"
+                                id="searchInput"
+                                placeholder="Cari nama cafe atau lokasi..."
+                            >
+
+                            <button type="submit">Cari</button>
+                        </form>
+
+                        <div class="hero-note">
+                            <span>✓</span>
+                            Temukan tempat yang cocok untuk aktivitasmu
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="hero-visual">
+
+                    <div class="hero-circle"></div>
+
+                    <div class="hero-student">
+                        <div class="student-emoji">👩🏻‍🎓</div>
+                        <div class="student-laptop">💻</div>
+                    </div>
+
+                    <div class="floating-label label-top">
+                        ☕ Cafe nyaman
+                    </div>
+
+                    <div class="floating-label label-bottom">
+                        📚 Waktunya produktif!
+                    </div>
+
+                    <span class="decor decor-one">✦</span>
+                    <span class="decor decor-two">✳</span>
+
+                </div>
+
+            </div>
+
+            <div class="home-bottom">
+                <span>RUANG UNTUK IDE DAN PRODUKTIVITASMU</span>
+                <span>PALU, INDONESIA ↘</span>
+            </div>
+
+        </div>
+
+
+        <!-- KATEGORI BERANDA -->
+
+        <div class="home-section">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">PILIH SUASANAMU</span>
+                    <h2>Butuh ruang untuk <span>apa hari ini?</span></h2>
+                </div>
+
+                <a href="#kategori" data-page="kategori" class="text-link">
+                    Lihat Semua ↗
+                </a>
+            </div>
+
+            <div class="category-grid">
+
+                <!-- KATEGORI 1 -->
+
+                <a href="#daftar-cafe" data-page="daftar-cafe"
+                   class="category-card category-teal">
+
+                    <div class="category-top">
+                        <span>01 / STUDY</span>
+                    </div>
+
+                    <div class="category-art">📚</div>
+
+                    <div class="category-bottom">
+                        <div>
+                            <h3>Study Mode</h3>
+                            <p>Temukan cafe dengan suasana nyaman untuk fokus belajar, membaca, dan menyelesaikan tugas kuliah.</p>
+                        </div>
+                    </div>
+
+                </a>
+
+
+                <!-- KATEGORI 2 -->
+
+                <a href="#daftar-cafe" data-page="daftar-cafe"
+                   class="category-card category-yellow">
+
+                    <div class="category-top">
+                        <span>02 / WORK</span>
+                    </div>
+
+                    <div class="category-art">💻</div>
+
+                    <div class="category-bottom">
+                        <div>
+                            <h3>Work Mode</h3>
+                            <p>Tempat yang mendukung aktivitas bekerja, mengerjakan tugas, dan menyelesaikan berbagai pekerjaan.</p>
+                        </div>
+                    </div>
+
+                </a>
+
+
+                <!-- KATEGORI 3 -->
+
+                <a href="#daftar-cafe" data-page="daftar-cafe"
+                   class="category-card category-peach">
+
+                    <div class="category-top">
+                        <span>03 / RELAX</span>
+                    </div>
+
+                    <div class="category-art">☕</div>
+
+                    <div class="category-bottom">
+                        <div>
+                            <h3>Coffee Break</h3>
+                            <p>Nikmati waktu santai dengan secangkir kopi atau minuman favorit untuk melepas penat sejenak.</p>
+                        </div>
+                    </div>
+
+                </a>
+
+
+                <!-- KATEGORI 4 -->
+
+                <a href="#daftar-cafe" data-page="daftar-cafe"
+                   class="category-card category-purple">
+
+                    <div class="category-top">
+                        <span>04 / SOCIAL</span>
+                    </div>
+
+                    <div class="category-art">🧑🏻‍🤝‍🧑🏻</div>
+
+                    <div class="category-bottom">
+                        <div>
+                            <h3>Hangout Space</h3>
+                            <p>Temukan tempat untuk berkumpul, mengobrol, berdiskusi, dan menghabiskan waktu bersama teman.</p>
+                        </div>
+                    </div>
+
+                </a>
+
+
+                <!-- KATEGORI 5 -->
+
+                <a href="#daftar-cafe" data-page="daftar-cafe"
+                   class="category-card category-teal">
+
+                    <div class="category-top">
+                        <span>05 / CREATIVE</span>
+                    </div>
+
+                    <div class="category-art">🎨</div>
+
+                    <div class="category-bottom">
+                        <div>
+                            <h3>Creative Space</h3>
+                            <p>Suasana menarik untuk mencari inspirasi, mengembangkan ide, dan menuangkan kreativitas.</p>
+                        </div>
+                    </div>
+
+                </a>
+
+
+                <!-- KATEGORI 6 -->
+
+                <a href="#daftar-cafe" data-page="daftar-cafe"
+                   class="category-card category-yellow">
+
+                    <div class="category-top">
+                        <span>06 / OUTDOOR</span>
+                    </div>
+
+                    <div class="category-art">🌿</div>
+
+                    <div class="category-bottom">
+                        <div>
+                            <h3>Outdoor Mood</h3>
+                            <p>Nikmati suasana ruang terbuka dengan udara segar untuk bersantai maupun melakukan aktivitas.</p>
+                        </div>
+                    </div>
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- REKOMENDASI CAFE BERANDA -->
+
+        <div class="home-section home-cafe-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="eyebrow">REKOMENDASI TEMPAT</span>
+                    <h2>Jelajahi cafe <span>favoritmu.</span></h2>
+
+                    <p class="section-description">
+                        Temukan pilihan cafe menarik di Kota Palu.
+                    </p>
+                </div>
+
+                <a href="#daftar-cafe" data-page="daftar-cafe" class="text-link">
+                    Lihat Semua Cafe ↗
+                </a>
+
+            </div>
+
+            <div class="cafe-grid" id="homeCafeContainer"></div>
+
+        </div>
+
+
+        <!-- TENTANG SINGKAT -->
+
+        <div class="home-about">
+
+            <div class="home-about-icon">📖</div>
+
+            <div>
+                <span class="eyebrow">KENALI RUANG NUGAS</span>
+
+                <h2>Lebih mudah menemukan tempat nyaman untuk produktif.</h2>
+
+                <p>
+                    Ruang Nugas membantu mahasiswa dan masyarakat
+                    menemukan cafe yang sesuai dengan aktivitas mereka
+                    di Kota Palu.
+                </p>
+            </div>
+
+            <a href="#tentang" data-page="tentang">
+                Tentang Kami ↗
+            </a>
+
+        </div>
+
+
+        <!-- CTA -->
+
+        <div class="home-cta">
+
+            <div>
+                <span>YOUR NEXT PRODUCTIVE DAY STARTS HERE</span>
+                <h2>Tempat nyaman, semangat pun bertambah.</h2>
+            </div>
+
+            <a href="#daftar-cafe" data-page="daftar-cafe">
+                Cari Cafe Sekarang ↗
+            </a>
+
+        </div>
+
+
+        <footer class="site-footer">
+
+            <a href="#beranda" class="logo footer-logo" data-page="beranda">
+                ✦ ruang<span>nugas.</span>
+            </a>
+
+            <p>© 2026 Ruang Nugas. Made with ☕ in Palu.</p>
+
+        </footer>
+
+    </section>
+
+
+    <!-- =========================
+         HALAMAN KATEGORI
+    ========================== -->
+
+    <section class="screen" id="kategori">
+
+        <div class="page-container">
+
+            <div class="page-heading">
+
+                <div>
+                    <span class="eyebrow">JELAJAHI KATEGORI</span>
+
+                    <h1>
+                        Pilih suasana,<br>
+                        <span>temukan ruangmu.</span>
+                    </h1>
+                </div>
+
+                <p>
+                    Setiap aktivitas punya suasana yang berbeda.
+                    Pilih kategori yang sesuai dengan kebutuhanmu.
+                </p>
+
+            </div>
+
+
+            <div class="category-grid">
+
+                <a href="#daftar-cafe" data-page="daftar-cafe"
+                   class="category-card category-teal">
+
+                    <div class="category-top">
+                        <span>01 / STUDY</span>
+                    </div>
+
+                    <div class="category-art">📚</div>
+
+                    <div class="category-bottom">
+                        <div>
+                            <h3>Study Mode</h3>
+                            <p>Temukan cafe dengan suasana nyaman untuk fokus belajar, membaca, dan menyelesaikan tugas kuliah.</p>
+                        </div>
+                    </div>
+
+                </a>
+
+
+                <a href="#daftar-cafe" data-page="daftar-cafe"
+                   class="category-card category-yellow">
+
+                    <div class="category-top">
+                        <span>02 / WORK</span>
+                    </div>
+
+                    <div class="category-art">💻</div>
+
+                    <div class="category-bottom">
+                        <div>
+                            <h3>Work Mode</h3>
+                            <p>Tempat yang mendukung aktivitas bekerja, mengerjakan tugas, dan menyelesaikan berbagai pekerjaan.</p>
+                        </div>
+                    </div>
+
+                </a>
+
+
+                <a href="#daftar-cafe" data-page="daftar-cafe"
+                   class="category-card category-peach">
+
+                    <div class="category-top">
+                        <span>03 / RELAX</span>
+                    </div>
+
+                    <div class="category-art">☕</div>
+
+                    <div class="category-bottom">
+                        <div>
+                            <h3>Coffee Break</h3>
+                            <p>Nikmati waktu santai dengan secangkir kopi atau minuman favorit untuk melepas penat sejenak.</p>
+                        </div>
+                    </div>
+
+                </a>
+
+
+                <a href="#daftar-cafe" data-page="daftar-cafe"
+                   class="category-card category-purple">
+
+                    <div class="category-top">
+                        <span>04 / SOCIAL</span>
+                    </div>
+
+                    <div class="category-art">🧑🏻‍🤝‍🧑🏻</div>
+
+                    <div class="category-bottom">
+                        <div>
+                            <h3>Hangout Space</h3>
+                            <p>Temukan tempat untuk berkumpul, mengobrol, berdiskusi, dan menghabiskan waktu bersama teman.</p>
+                        </div>
+                    </div>
+
+                </a>
+
+
+                <a href="#daftar-cafe" data-page="daftar-cafe"
+                   class="category-card category-teal">
+
+                    <div class="category-top">
+                        <span>05 / CREATIVE</span>
+                    </div>
+
+                    <div class="category-art">🎨</div>
+
+                    <div class="category-bottom">
+                        <div>
+                            <h3>Creative Space</h3>
+                            <p>Suasana menarik untuk mencari inspirasi, mengembangkan ide, dan menuangkan kreativitas.</p>
+                        </div>
+                    </div>
+
+                </a>
+
+
+                <a href="#daftar-cafe" data-page="daftar-cafe"
+                   class="category-card category-yellow">
+
+                    <div class="category-top">
+                        <span>06 / OUTDOOR</span>
+                    </div>
+
+                    <div class="category-art">🌿</div>
+
+                    <div class="category-bottom">
+                        <div>
+                            <h3>Outdoor Mood</h3>
+                            <p>Nikmati suasana ruang terbuka dengan udara segar untuk bersantai maupun melakukan aktivitas.</p>
+                        </div>
+                    </div>
+
+                </a>
+
+            </div>
+
+
+            <div class="category-footer">
+                <span>YOUR MOOD, YOUR SPACE.</span>
+                <span>MADE FOR YOUR PRODUCTIVE DAYS ✦</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         HALAMAN DAFTAR CAFE
+    ========================== -->
+
+    <section class="screen" id="daftar-cafe">
+
+        <div class="page-container">
+
+            <div class="cafe-page-header">
+
+                <div class="cafe-page-title">
+
+                    <span class="eyebrow">REKOMENDASI TEMPAT</span>
+
+                    <h1>
+                        Temukan cafe <span>favoritmu.</span>
+                    </h1>
+
+                    <p>
+                        Jelajahi pilihan cafe di Kota Palu untuk belajar,
+                        mengerjakan tugas, dan bersantai.
+                    </p>
+
+                </div>
+
+                <button class="favorite-filter" id="favoriteFilter">
+                    ♡ Cafe Favorit Saya
+                </button>
+
+            </div>
+
+
+            <form class="cafe-search" id="cafeSearchForm">
+
+                <span class="search-icon">⌕</span>
+
+                <input
+                    type="text"
+                    id="cafeSearchInput"
+                    placeholder="Cari nama cafe atau lokasi..."
+                >
+
+                <button type="submit">Cari</button>
+
+            </form>
+
+
+            <div class="cafe-toolbar">
+
+                <span id="cafeCount">Memuat cafe...</span>
+
+                <span>Jelajahi pilihan cafe di Kota Palu</span>
+
+            </div>
+
+
+            <div class="cafe-grid" id="cafeContainer"></div>
+
+
+            <div class="empty-message" id="emptyMessage" hidden>
+
+                <div>☕</div>
+
+                <h3>Cafe tidak ditemukan</h3>
+
+                <p>Coba gunakan nama atau lokasi yang berbeda.</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         HALAMAN TENTANG KAMI
+    ========================== -->
+
+    <section class="screen" id="tentang">
+
+        <div class="about-page">
+
+            <div class="about-visual">
+
+                <div class="about-card">
+
+                    <div class="about-emoji">📖</div>
+
+                    <span>YOUR SPACE TO GROW</span>
+
+                    <h3>
+                        Belajar lebih nyaman,
+                        ide lebih berkembang.
+                    </h3>
+
+                </div>
+
+            </div>
+
+
+            <div class="about-content">
+
+                <span class="eyebrow">TENTANG RUANG NUGAS</span>
+
+                <h1>
+                    Bukan sekadar<br>
+                    <span>tempat ngopi.</span>
+                </h1>
+
+                <p>
+                    Ruang Nugas merupakan platform direktori cafe di Kota Palu
+                    yang membantu mahasiswa dan masyarakat menemukan tempat
+                    nyaman untuk belajar, mengerjakan tugas, bekerja,
+                    maupun menghabiskan waktu bersama.
+                </p>
+
+                <p>
+                    Kami ingin membuat pencarian tempat menjadi lebih mudah,
+                    praktis, dan menyenangkan.
+                </p>
+
+                <a href="#daftar-cafe" data-page="daftar-cafe">
+                    Mulai Jelajahi ↗
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <footer class="about-footer">
+
+            <div>
+
+                <a href="#beranda" class="logo footer-logo" data-page="beranda">
+                    ✦ ruang<span>nugas.</span>
+                </a>
+
+                <p>Temukan ruang nyaman untuk belajar dan berkembang.</p>
+
+            </div>
+
+            <span>© 2026 Ruang Nugas. Made with ☕ in Palu.</span>
+
+        </footer>
+
+    </section>
+
+</main>
+
+
+<!-- JAVASCRIPT -->
+
+<script src="js/data-cafe.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>

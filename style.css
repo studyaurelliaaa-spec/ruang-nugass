@@ -1,0 +1,1950 @@
+/* =========================================
+   RUANG NUGAS
+   FRESH TEAL & COLORFUL PASTEL
+   FONT: PLUS JAKARTA SANS
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --teal: #397F7A;
+    --teal-dark: #245653;
+    --teal-soft: #DCEFE5;
+    --cream: #F8F7F1;
+    --mint-white: #F0F7F2;
+    --white: #FFFFFF;
+    --yellow: #F9EDC9;
+    --peach: #F8DFD2;
+    --lavender: #E8E2F4;
+    --coral: #E99A78;
+    --text: #303C3A;
+    --muted: #788581;
+    --border: #E6EAE4;
+    --shadow: 0 8px 25px rgba(36, 86, 83, 0.08);
+    --shadow-hover: 0 15px 35px rgba(36, 86, 83, 0.13);
+}
+
+/* =========================================
+   RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    overflow-x: hidden;
+    font-weight: 500;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* =========================================
+   NAVBAR
+========================================= */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    background: var(--teal-dark);
+    box-shadow: 0 3px 15px rgba(36, 86, 83, 0.12);
+}
+
+.nav-container {
+    max-width: 1200px;
+    width: 90%;
+    min-height: 75px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.logo {
+    color: white;
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    white-space: nowrap;
+}
+
+.logo span:last-child,
+.logo-icon {
+    color: #A9DCC5;
+}
+
+.logo-icon {
+    margin-right: 5px;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.nav-menu a {
+    color: #E2EFEB;
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.25s;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+    color: #B9E7D1;
+}
+
+.nav-button {
+    background: #B9E7D1;
+    color: var(--teal-dark);
+    padding: 12px 18px;
+    border-radius: 9px;
+    font-size: 11px;
+    font-weight: 800;
+    white-space: nowrap;
+    transition: 0.25s;
+}
+
+.nav-button:hover {
+    background: #D5EBCB;
+    transform: translateY(-2px);
+}
+
+/* MENU MOBILE */
+
+.menu-toggle {
+    display: none;
+    width: 38px;
+    height: 38px;
+    border: none;
+    background: transparent;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 23px;
+    height: 2px;
+    background: white;
+    border-radius: 5px;
+}
+
+/* =========================================
+   SCREEN
+========================================= */
+
+.screen {
+    display: none;
+    min-height: 80vh;
+    animation: screenFade 0.3s ease;
+}
+
+.screen.active {
+    display: block;
+}
+
+@keyframes screenFade {
+    from {
+        opacity: 0;
+        transform: translateY(7px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.home-wrapper {
+    background: var(--mint-white);
+    padding: 55px 5% 25px;
+}
+
+.hero-container {
+    max-width: 1160px;
+    min-height: 430px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-content {
+    max-width: 570px;
+    width: 100%;
+}
+
+.hero-text-box {
+    width: 100%;
+    padding: 35px;
+    background: #FFFFFF;
+    border: 1px solid #E6EAE4;
+    border-radius: 22px;
+    box-shadow: 0 12px 35px rgba(36, 86, 83, 0.08);
+    transition: 0.3s ease;
+}
+
+.hero-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 9px 14px;
+    background: #DCEFE5;
+    color: var(--teal);
+    border-radius: 30px;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 23px;
+}
+
+.hero-label span {
+    color: var(--coral);
+}
+
+.hero-content h1 {
+    color: var(--teal-dark);
+    font-size: clamp(38px, 4.5vw, 54px);
+    font-weight: 800;
+    letter-spacing: -2px;
+    line-height: 1.2;
+    margin-bottom: 19px;
+}
+
+.hero-content h1 span {
+    display: block;
+    color: var(--teal);
+}
+
+.hero-text-box > p {
+    max-width: 470px;
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+/* SEARCH BERANDA */
+
+.search-box {
+    max-width: 490px;
+    min-height: 58px;
+    padding: 6px 7px 6px 17px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    box-shadow: 0 5px 20px rgba(36, 86, 83, 0.04);
+}
+
+.search-icon {
+    color: var(--teal);
+    font-size: 24px;
+}
+
+.search-box input,
+.cafe-search input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--text);
+    font-size: 11px;
+    font-weight: 500;
+}
+
+.search-box input::placeholder,
+.cafe-search input::placeholder {
+    color: #A5AFA9;
+}
+
+.search-box button,
+.cafe-search button {
+    border: none;
+    background: var(--teal);
+    color: white;
+    padding: 12px 23px;
+    border-radius: 8px;
+    font-size: 11px;
+    font-weight: 800;
+    transition: 0.25s;
+}
+
+.search-box button:hover,
+.cafe-search button:hover {
+    background: var(--teal-dark);
+}
+
+.hero-note {
+    margin-top: 17px;
+    color: var(--muted);
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.hero-note span {
+    color: var(--teal);
+    font-weight: 800;
+    margin-right: 5px;
+}
+
+/* =========================================
+   HERO ILLUSTRATION
+========================================= */
+
+.hero-visual {
+    min-height: 370px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    isolation: isolate;
+}
+
+.hero-circle {
+    position: absolute;
+    width: 315px;
+    height: 315px;
+    border-radius: 50%;
+    background: #DCEFE5;
+    z-index: 0;
+}
+
+.hero-student {
+    position: relative;
+    z-index: 2;
+    width: 270px;
+    height: 290px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.student-emoji {
+    font-size: 165px;
+    position: relative;
+    z-index: 2;
+    filter: drop-shadow(0 8px 8px rgba(36, 86, 83, 0.08));
+}
+
+.student-laptop {
+    position: absolute;
+    font-size: 67px;
+    right: -2px;
+    bottom: 15px;
+    z-index: 3;
+}
+
+.floating-label {
+    position: absolute;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 13px 16px;
+    border-radius: 13px;
+    font-size: 10px;
+    font-weight: 800;
+    color: var(--teal-dark);
+    box-shadow: 0 8px 25px rgba(36, 86, 83, 0.12);
+    animation: floatingCard 4s ease-in-out infinite;
+    white-space: nowrap;
+}
+
+.label-top {
+    top: 48px;
+    right: -5px;
+    background: #FFFFFF;
+    border: 1px solid #E1EDE4;
+}
+
+.label-bottom {
+    bottom: 42px;
+    left: -5px;
+    background: #F9EDC9;
+    border: 1px solid #F0E2B7;
+    animation-delay: 1s;
+}
+
+.hero-visual::before {
+    content: "📚";
+    position: absolute;
+    top: 105px;
+    left: 2%;
+    z-index: 4;
+    width: 49px;
+    height: 49px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #F8DFD2;
+    border-radius: 14px;
+    font-size: 23px;
+    box-shadow: 0 7px 20px rgba(36, 86, 83, 0.10);
+    transform: rotate(-9deg);
+    animation: floatingCard 4.5s ease-in-out infinite;
+}
+
+.hero-visual::after {
+    content: "☕";
+    position: absolute;
+    right: 3%;
+    bottom: 105px;
+    z-index: 4;
+    width: 49px;
+    height: 49px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #E8E2F4;
+    border-radius: 14px;
+    font-size: 23px;
+    box-shadow: 0 7px 20px rgba(36, 86, 83, 0.10);
+    transform: rotate(9deg);
+    animation: floatingCard 5s ease-in-out infinite;
+}
+
+.decor {
+    position: absolute;
+    z-index: 3;
+    font-size: 27px;
+}
+
+.decor-one {
+    top: 35px;
+    left: 12%;
+    color: var(--coral);
+}
+
+.decor-two {
+    bottom: 35px;
+    right: 13%;
+    color: #E8B94E;
+}
+
+@keyframes floatingCard {
+    0%, 100% {
+        translate: 0 0;
+    }
+
+    50% {
+        translate: 0 -8px;
+    }
+}
+
+/* =========================================
+   HOME BOTTOM
+========================================= */
+
+.home-bottom {
+    max-width: 1160px;
+    margin: 35px auto 0;
+    padding: 17px 0;
+    border-top: 1px solid #DCE8DF;
+    display: flex;
+    justify-content: space-between;
+    color: var(--muted);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+/* =========================================
+   SECTION
+========================================= */
+
+.home-section {
+    max-width: 1160px;
+    width: 90%;
+    margin: auto;
+    padding: 65px 0 15px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 20px;
+    margin-bottom: 27px;
+}
+
+.eyebrow {
+    display: inline-block;
+    color: var(--teal);
+    background: #DCEFE5;
+    padding: 7px 12px;
+    border-radius: 30px;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.section-heading h2 {
+    color: var(--teal-dark);
+    font-size: 29px;
+    font-weight: 800;
+    letter-spacing: -0.8px;
+    line-height: 1.3;
+}
+
+.section-heading h2 span {
+    color: var(--teal);
+}
+
+.section-description {
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 500;
+    margin-top: 8px;
+}
+
+.text-link {
+    color: var(--teal);
+    font-size: 11px;
+    font-weight: 800;
+    white-space: nowrap;
+    transition: 0.2s;
+}
+
+.text-link:hover {
+    color: var(--coral);
+}
+
+/* =========================================
+   KATEGORI BERANDA
+========================================= */
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+#beranda .category-card {
+    min-height: 255px;
+    padding: 18px;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    transition: 0.3s ease;
+    border: 1px solid transparent;
+}
+
+#beranda .category-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow);
+}
+
+#beranda .category-card:nth-child(5) {
+    grid-column: 2;
+}
+
+#beranda .category-card:nth-child(6) {
+    grid-column: 3;
+}
+
+.category-teal {
+    background: #DCEFE5;
+    border-color: #CCE4D6;
+}
+
+.category-yellow {
+    background: #F9EDC9;
+    border-color: #F0E2B7;
+}
+
+.category-peach {
+    background: #F8DFD2;
+    border-color: #F0D2C2;
+}
+
+.category-purple {
+    background: #E8E2F4;
+    border-color: #DCD3ED;
+}
+
+.category-top {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    color: var(--teal-dark);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+}
+
+.category-arrow,
+.category-bottom > span {
+    display: none !important;
+}
+
+.category-art {
+    text-align: center;
+    font-size: 46px;
+    padding: 10px 0;
+    transition: 0.3s ease;
+}
+
+.category-card:hover .category-art {
+    transform: scale(1.1);
+}
+
+.category-bottom {
+    display: block;
+    color: var(--teal-dark);
+    margin-top: 10px;
+}
+
+.category-bottom h3 {
+    font-size: 13px;
+    font-weight: 800;
+    line-height: 1.4;
+    margin-bottom: 7px;
+}
+
+.category-bottom p {
+    color: #687A73;
+    font-size: 9px;
+    font-weight: 500;
+    line-height: 1.7;
+}
+
+/* =========================================
+   REKOMENDASI CAFE BERANDA
+========================================= */
+
+.home-cafe-section {
+    max-width: none;
+    width: 100%;
+    padding: 70px max(5%, calc((100% - 1160px) / 2)) 75px;
+    background:
+        radial-gradient(circle at 8% 20%, rgba(220, 239, 229, 0.55), transparent 25%),
+        radial-gradient(circle at 92% 80%, rgba(249, 237, 201, 0.4), transparent 25%),
+        #F4F7F1;
+}
+
+.home-cafe-section .section-heading {
+    max-width: 1160px;
+    margin: 0 auto 32px;
+}
+
+.home-cafe-section .section-heading h2 {
+    font-size: 31px;
+}
+
+.home-cafe-section .section-description {
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+/* GRID CAFE */
+
+.cafe-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+/* KARTU CAFE */
+
+.cafe-card {
+    min-width: 0;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: #FFFFFF;
+    border: 1px solid #E5ECE6;
+    border-radius: 19px;
+    box-shadow: 0 7px 22px rgba(36, 86, 83, 0.055);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cafe-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 17px 35px rgba(36, 86, 83, 0.13);
+}
+
+/* AREA GAMBAR */
+
+.cafe-image-wrap {
+    position: relative;
+    width: 100%;
+    height: 215px;
+    overflow: hidden;
+    background: #DCEFE5;
+}
+
+.cafe-image-wrap::after {
+    content: "";
+    position: absolute;
+    inset: 45% 0 0;
+    background: linear-gradient(
+        to bottom,
+        transparent,
+        rgba(24, 54, 49, 0.20)
+    );
+    pointer-events: none;
+}
+
+.cafe-image-wrap img,
+.cafe-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.55s ease;
+}
+
+.cafe-card:hover .cafe-image-wrap img {
+    transform: scale(1.055);
+}
+
+/* LABEL KATEGORI */
+
+.cafe-tag {
+    position: absolute;
+    z-index: 2;
+    left: 15px;
+    bottom: 14px;
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 12px;
+    color: var(--teal-dark);
+    background: rgba(220, 239, 229, 0.96);
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: 30px;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 0.3px;
+    backdrop-filter: blur(8px);
+}
+
+/* TOMBOL FAVORIT */
+
+.favorite-button {
+    position: absolute;
+    z-index: 3;
+    top: 14px;
+    right: 14px;
+    width: 39px;
+    height: 39px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.75);
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.94);
+    color: var(--teal);
+    font-size: 21px;
+    line-height: 1;
+    box-shadow: 0 4px 13px rgba(36, 86, 83, 0.12);
+    transition: 0.25s ease;
+}
+
+.favorite-button:hover {
+    transform: scale(1.1);
+    background: #FFFFFF;
+    color: #E77979;
+}
+
+.favorite-button.active {
+    background: #FCE5E2;
+    border-color: #FCE5E2;
+    color: #E36E70;
+}
+
+/* INFORMASI CAFE */
+
+.cafe-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 21px 20px 19px;
+}
+
+.cafe-info h3 {
+    color: var(--teal-dark);
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: -0.4px;
+    line-height: 1.4;
+    margin-bottom: 11px;
+}
+
+/* LOKASI CAFE */
+
+.cafe-location {
+    width: 100%;
+    min-height: 34px;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    color: var(--muted);
+    font-size: 10px;
+    font-weight: 600;
+    line-height: 1.7;
+    margin-bottom: 16px;
+}
+
+.cafe-location > span:first-child {
+    flex-shrink: 0;
+    color: var(--coral);
+    font-size: 16px;
+    font-weight: 800;
+    line-height: 1.3;
+}
+
+/* HARGA CAFE */
+
+.cafe-price {
+    display: inline-flex;
+    align-items: center;
+    width: fit-content;
+    max-width: 100%;
+    padding: 9px 12px;
+    margin: 0 0 18px;
+    color: #82622B;
+    background: #FFF4D8;
+    border: 1px solid #F5E8C4;
+    border-radius: 9px;
+    font-size: 10px;
+    font-weight: 800;
+    line-height: 1.5;
+}
+
+/* FOOTER KARTU CAFE */
+
+.cafe-card-footer {
+    width: 100%;
+    margin-top: auto;
+    padding-top: 15px;
+    border-top: 1px solid #EDF0EB;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.cafe-card-footer > span {
+    color: #96A29C;
+    font-size: 9px;
+    font-weight: 700;
+}
+
+/* TOMBOL DETAIL */
+
+.detail-button {
+    min-height: 39px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 10px 15px;
+    border: 1px solid var(--teal);
+    border-radius: 9px;
+    background: var(--teal);
+    color: #FFFFFF;
+    font-size: 10px;
+    font-weight: 800;
+    white-space: nowrap;
+    transition: 0.25s ease;
+}
+
+.detail-button:hover {
+    background: var(--teal-dark);
+    border-color: var(--teal-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 13px rgba(36, 86, 83, 0.15);
+}
+
+/* KHUSUS KARTU REKOMENDASI BERANDA */
+
+#beranda .home-cafe-section .cafe-grid {
+    max-width: 1160px;
+    margin: auto;
+    align-items: stretch;
+}
+
+#beranda .home-cafe-section .cafe-card {
+    min-height: 390px;
+}
+
+#beranda .home-cafe-section .cafe-image-wrap {
+    height: 225px;
+}
+
+#beranda .home-cafe-section .cafe-info {
+    padding: 20px;
+}
+
+/* =========================================
+   HOME ABOUT
+========================================= */
+
+.home-about {
+    max-width: 1160px;
+    width: 90%;
+    margin: 10px auto 60px;
+    padding: 28px 32px;
+    display: flex;
+    align-items: center;
+    gap: 23px;
+    background: #DCEFE5;
+    border-radius: 15px;
+}
+
+.home-about-icon {
+    width: 65px;
+    height: 65px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    border-radius: 15px;
+    font-size: 30px;
+}
+
+.home-about h2 {
+    color: var(--teal-dark);
+    font-size: 21px;
+    font-weight: 800;
+    margin-bottom: 7px;
+}
+
+.home-about p {
+    max-width: 650px;
+    color: var(--muted);
+    font-size: 10px;
+    font-weight: 500;
+    line-height: 1.8;
+}
+
+.home-about > a {
+    margin-left: auto;
+    white-space: nowrap;
+    color: var(--teal);
+    font-size: 10px;
+    font-weight: 800;
+}
+
+/* =========================================
+   CTA
+========================================= */
+
+.home-cta {
+    background: var(--teal-dark);
+    color: white;
+    padding: 35px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.home-cta > div > span {
+    color: #B9E7D1;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+}
+
+.home-cta h2 {
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    margin-top: 8px;
+}
+
+.home-cta > a {
+    background: #B9E7D1;
+    color: var(--teal-dark);
+    padding: 13px 19px;
+    border-radius: 8px;
+    font-size: 10px;
+    font-weight: 800;
+    white-space: nowrap;
+    transition: 0.2s;
+}
+
+.home-cta > a:hover {
+    background: #D5EBCB;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.site-footer {
+    background: var(--teal-dark);
+    padding: 25px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-logo {
+    font-size: 19px;
+}
+
+.site-footer p {
+    color: #D8E7E1;
+    font-size: 10px;
+    font-weight: 500;
+}
+
+/* =========================================
+   PAGE CONTAINER
+========================================= */
+
+.page-container {
+    max-width: 1160px;
+    width: 90%;
+    margin: auto;
+    padding: 55px 0 70px;
+}
+
+.page-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 35px;
+    margin-bottom: 35px;
+}
+
+.page-heading h1 {
+    color: var(--teal-dark);
+    font-size: 40px;
+    line-height: 1.2;
+    font-weight: 800;
+    letter-spacing: -1.2px;
+}
+
+.page-heading h1 span {
+    color: var(--teal);
+}
+
+.page-heading > p {
+    max-width: 350px;
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 1.8;
+    padding-bottom: 5px;
+}
+
+/* =========================================
+   HALAMAN KATEGORI
+========================================= */
+
+#kategori {
+    background: var(--cream);
+}
+
+#kategori .category-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+#kategori .category-card {
+    min-height: 300px;
+    padding: 24px;
+}
+
+#kategori .category-art {
+    font-size: 65px;
+}
+
+#kategori .category-bottom h3 {
+    font-size: 16px;
+}
+
+#kategori .category-bottom p {
+    font-size: 11px;
+}
+
+.category-footer {
+    margin-top: 35px;
+    padding-top: 17px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    color: var(--muted);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* =========================================
+   DAFTAR CAFE
+========================================= */
+
+#daftar-cafe {
+    background: var(--cream);
+}
+
+.cafe-page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.cafe-page-title h1 {
+    color: var(--teal-dark);
+    font-size: 37px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    margin: 3px 0 8px;
+}
+
+.cafe-page-title h1 span {
+    color: var(--teal);
+}
+
+.cafe-page-title p {
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 1.8;
+}
+
+.favorite-filter {
+    padding: 12px 17px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    color: var(--teal-dark);
+    font-size: 10px;
+    font-weight: 800;
+    white-space: nowrap;
+    transition: 0.25s;
+}
+
+.favorite-filter:hover,
+.favorite-filter.active {
+    background: var(--teal-soft);
+    border-color: var(--teal-soft);
+}
+
+/* SEARCH CAFE */
+
+.cafe-search {
+    max-width: 520px;
+    height: 53px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 6px 7px 6px 16px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.cafe-search .search-icon {
+    font-size: 22px;
+}
+
+.cafe-search button {
+    padding: 11px 22px;
+}
+
+/* TOOLBAR */
+
+.cafe-toolbar {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin: 22px 0;
+    color: var(--muted);
+    font-size: 10px;
+    font-weight: 500;
+}
+
+#cafeCount {
+    color: var(--teal-dark);
+    font-weight: 800;
+}
+
+/* PESAN KOSONG */
+
+.empty-message {
+    text-align: center;
+    padding: 55px 20px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+}
+
+.empty-message[hidden] {
+    display: none !important;
+}
+
+.empty-message > div {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.empty-message h3 {
+    color: var(--teal-dark);
+    font-size: 17px;
+    font-weight: 800;
+    margin-bottom: 7px;
+}
+
+.empty-message p {
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 500;
+}
+
+/* =========================================
+   TENTANG KAMI
+========================================= */
+
+#tentang {
+    background: var(--cream);
+}
+
+.about-page {
+    max-width: 1080px;
+    width: 90%;
+    margin: auto;
+    padding: 75px 0;
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.about-visual {
+    min-height: 330px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #DCEFE5;
+    border-radius: 25px;
+    padding: 30px;
+}
+
+.about-card {
+    max-width: 290px;
+    padding: 30px;
+    background: white;
+    border-radius: 17px;
+    box-shadow: var(--shadow);
+}
+
+.about-emoji {
+    font-size: 65px;
+    margin-bottom: 18px;
+}
+
+.about-card > span {
+    color: var(--teal);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.about-card h3 {
+    color: var(--teal-dark);
+    font-size: 23px;
+    font-weight: 800;
+    line-height: 1.35;
+    margin-top: 12px;
+}
+
+.about-content h1 {
+    color: var(--teal-dark);
+    font-size: 43px;
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.about-content h1 span {
+    color: var(--teal);
+}
+
+.about-content > p {
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 1.9;
+    margin-bottom: 13px;
+}
+
+.about-content > a {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 13px 20px;
+    border-radius: 8px;
+    background: var(--teal);
+    color: white;
+    font-size: 10px;
+    font-weight: 800;
+    transition: 0.2s;
+}
+
+.about-content > a:hover {
+    background: var(--teal-dark);
+}
+
+/* FOOTER ABOUT */
+
+.about-footer {
+    background: var(--teal-dark);
+    color: white;
+    padding: 25px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.about-footer p {
+    color: #D8E7E1;
+    font-size: 10px;
+    margin-top: 7px;
+}
+
+.about-footer > span {
+    color: #D8E7E1;
+    font-size: 10px;
+}
+
+/* =========================================
+   RESPONSIVE TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .nav-container {
+        gap: 18px;
+    }
+
+    .nav-menu {
+        gap: 19px;
+    }
+
+    .hero-container {
+        gap: 20px;
+    }
+
+    .hero-text-box {
+        padding: 27px;
+    }
+
+    .hero-content h1 {
+        font-size: 43px;
+    }
+
+    .hero-circle {
+        width: 270px;
+        height: 270px;
+    }
+
+    .student-emoji {
+        font-size: 140px;
+    }
+
+    #beranda .category-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    #beranda .category-card:nth-child(5),
+    #beranda .category-card:nth-child(6) {
+        grid-column: auto;
+    }
+
+    .cafe-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .about-page {
+        gap: 35px;
+    }
+
+}
+
+/* =========================================
+   RESPONSIVE TABLET KECIL
+========================================= */
+
+@media (max-width: 760px) {
+
+    .nav-container {
+        min-height: 68px;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .menu-toggle {
+        display: flex;
+        margin-left: auto;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+    .nav-menu {
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 10px 5% 17px;
+        background: var(--teal-dark);
+        box-shadow: 0 10px 18px rgba(36, 86, 83, 0.12);
+    }
+
+    .nav-menu.show {
+        display: flex;
+    }
+
+    .nav-menu a {
+        padding: 13px 5px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+    }
+
+    .hero-container {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero-visual {
+        min-height: 310px;
+    }
+
+    .hero-circle {
+        width: 250px;
+        height: 250px;
+    }
+
+    .hero-student {
+        height: 260px;
+    }
+
+    .student-emoji {
+        font-size: 135px;
+    }
+
+    .label-top {
+        right: 8%;
+    }
+
+    .label-bottom {
+        left: 7%;
+    }
+
+    .home-bottom {
+        margin-top: 15px;
+    }
+
+    .page-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 13px;
+    }
+
+    #kategori .category-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .about-page {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .about-visual {
+        min-height: 280px;
+    }
+
+    .home-about {
+        flex-wrap: wrap;
+    }
+
+    .home-about > a {
+        margin-left: 88px;
+    }
+
+}
+
+/* =========================================
+   RESPONSIVE MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .home-wrapper {
+        padding: 35px 5% 20px;
+    }
+
+    .hero-text-box {
+        padding: 23px 20px;
+        border-radius: 18px;
+    }
+
+    .hero-label {
+        font-size: 8px;
+        padding: 8px 11px;
+        margin-bottom: 18px;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(34px, 9vw, 43px);
+        letter-spacing: -1.5px;
+    }
+
+    .hero-text-box > p {
+        font-size: 11px;
+    }
+
+    .search-box {
+        min-height: 52px;
+        gap: 8px;
+        padding-left: 12px;
+    }
+
+    .search-box input {
+        font-size: 10px;
+    }
+
+    .search-box button {
+        padding: 11px 15px;
+    }
+
+    .hero-note {
+        font-size: 9px;
+    }
+
+    .hero-visual {
+        min-height: 280px;
+    }
+
+    .hero-circle {
+        width: 220px;
+        height: 220px;
+    }
+
+    .hero-student {
+        height: 235px;
+    }
+
+    .student-emoji {
+        font-size: 120px;
+    }
+
+    .student-laptop {
+        font-size: 53px;
+    }
+
+    .floating-label {
+        padding: 10px 12px;
+        font-size: 9px;
+    }
+
+    .label-top {
+        top: 20px;
+        right: 0;
+    }
+
+    .label-bottom {
+        bottom: 20px;
+        left: 0;
+    }
+
+    .hero-visual::before {
+        top: 75px;
+        left: 0;
+        width: 40px;
+        height: 40px;
+        font-size: 19px;
+    }
+
+    .hero-visual::after {
+        right: 0;
+        bottom: 75px;
+        width: 40px;
+        height: 40px;
+        font-size: 19px;
+    }
+
+    .home-bottom {
+        font-size: 7px;
+        letter-spacing: 0.6px;
+        gap: 10px;
+    }
+
+    .home-section {
+        padding-top: 48px;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 13px;
+        margin-bottom: 22px;
+    }
+
+    .section-heading h2,
+    .home-cafe-section .section-heading h2 {
+        font-size: 25px;
+    }
+
+    .section-description {
+        font-size: 10px;
+    }
+
+    .text-link {
+        font-size: 10px;
+    }
+
+    #beranda .category-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    #beranda .category-card {
+        min-height: 225px;
+        padding: 13px;
+        border-radius: 13px;
+    }
+
+    #beranda .category-card:nth-child(5),
+    #beranda .category-card:nth-child(6) {
+        grid-column: auto;
+    }
+
+    .category-top {
+        font-size: 8px;
+        letter-spacing: 0.7px;
+    }
+
+    .category-art {
+        font-size: 37px;
+    }
+
+    .category-bottom h3 {
+        font-size: 11px;
+    }
+
+    .category-bottom p {
+        font-size: 8px;
+        line-height: 1.6;
+    }
+
+    /* REKOMENDASI CAFE MOBILE */
+
+    .home-cafe-section {
+        padding: 50px 5% 55px;
+    }
+
+    .cafe-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .cafe-card {
+        border-radius: 16px;
+    }
+
+    #beranda .home-cafe-section .cafe-card {
+        min-height: auto;
+    }
+
+    #beranda .home-cafe-section .cafe-image-wrap {
+        height: 210px;
+    }
+
+    .cafe-info {
+        padding: 18px;
+    }
+
+    .cafe-info h3 {
+        font-size: 17px;
+    }
+
+    .cafe-location {
+        font-size: 10px;
+    }
+
+    .cafe-card-footer {
+        padding-top: 13px;
+    }
+
+    .detail-button {
+        min-height: 37px;
+        padding: 9px 13px;
+        font-size: 9px;
+    }
+
+    .home-about {
+        padding: 22px;
+        gap: 15px;
+        margin-bottom: 40px;
+    }
+
+    .home-about-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 24px;
+    }
+
+    .home-about h2 {
+        font-size: 17px;
+    }
+
+    .home-about p {
+        font-size: 9px;
+    }
+
+    .home-about > a {
+        margin-left: 65px;
+    }
+
+    .home-cta {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 30px 5%;
+    }
+
+    .home-cta h2 {
+        font-size: 20px;
+    }
+
+    .site-footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .site-footer p {
+        font-size: 9px;
+    }
+
+    /* HALAMAN KATEGORI */
+
+    .page-container {
+        padding: 40px 0 55px;
+    }
+
+    .page-heading h1 {
+        font-size: 33px;
+    }
+
+    #kategori .category-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    #kategori .category-card {
+        min-height: 240px;
+        padding: 20px;
+    }
+
+    #kategori .category-art {
+        font-size: 52px;
+    }
+
+    #kategori .category-bottom h3 {
+        font-size: 14px;
+    }
+
+    #kategori .category-bottom p {
+        font-size: 10px;
+    }
+
+    .category-footer {
+        flex-direction: column;
+        gap: 10px;
+        font-size: 8px;
+    }
+
+    /* HALAMAN DAFTAR CAFE */
+
+    .cafe-page-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .cafe-page-title h1 {
+        font-size: 30px;
+    }
+
+    .favorite-filter {
+        font-size: 10px;
+    }
+
+    .cafe-search {
+        width: 100%;
+        height: 50px;
+        gap: 8px;
+        padding-left: 11px;
+    }
+
+    .cafe-search input {
+        font-size: 10px;
+    }
+
+    .cafe-search button {
+        padding: 10px 15px;
+    }
+
+    .cafe-toolbar {
+        font-size: 9px;
+    }
+
+    /* TENTANG KAMI */
+
+    .about-page {
+        padding: 45px 0;
+    }
+
+    .about-visual {
+        min-height: 250px;
+        padding: 20px;
+    }
+
+    .about-card {
+        padding: 24px;
+    }
+
+    .about-content h1 {
+        font-size: 36px;
+    }
+
+    .about-footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}
+
+/* =========================================
+   MOBILE KECIL
+========================================= */
+
+@media (max-width: 380px) {
+
+    .hero-content h1 {
+        font-size: 33px;
+    }
+
+    .hero-label {
+        font-size: 7px;
+        letter-spacing: 0.5px;
+    }
+
+    .home-bottom {
+        font-size: 6px;
+    }
+
+    #beranda .category-card {
+        min-height: 205px;
+        padding: 11px;
+    }
+
+    .category-art {
+        font-size: 33px;
+    }
+
+    .category-bottom h3 {
+        font-size: 10px;
+    }
+
+    .category-bottom p {
+        font-size: 7px;
+    }
+
+    .cafe-card-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .detail-button {
+        width: 100%;
+    }
+
+    .home-cta h2 {
+        font-size: 18px;
+    }
+
+}
+
+/* =========================================
+   AKSESIBILITAS
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+}
